@@ -1,0 +1,152 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #065f46);
+}
+
+/* CONTAINER (CARD) */
+.container {
+  width: 320px;
+
+  padding: 30px;
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+
+  text-align: center;
+  color: rgb(255, 255, 255);
+}
+
+/* TÍTULO */
+.container h1 {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 12px;
+
+  border-radius: 10px;
+  border: none;
+
+  margin-bottom: 15px;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+}
+
+/* SELECTS */
+.selects {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+select {
+  flex: 1;
+  padding: 10px;
+  min-width: 0;
+  border-radius: 10px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+}
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* BOTÃO INVERTER */
+.btn-secondary {
+  flex: 1;
+  padding: 10px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+/* BOTÃO CONVERTER */
+.btn-primary {
+  flex: 2;
+  padding: 10px;
+
+  border-radius: 10px;
+  border: none;
+
+  background: linear-gradient(135deg, #00ff88, #00c853);
+  color: #002b1a;
+
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0, 255, 136, 0.4);
+}
+
+/* RESULTADO */
+.resultado-box {
+  margin-top: 10px;
+}
+
+#resultado {
+  display: block;
+  padding: 15px;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #00ff88, #00c853);
+  color: #002b1a;
+
+  font-weight: bold;
+  font-size: 20px;
+
+  box-shadow: 0 5px 20px rgba(0, 255, 136, 0.4);
+
+  transition: 0.2s;
+}
+
+#resultado:hover {
+  transform: scale(1.05);
+}
+option {
+  background-color: #1e293b;
+  color: white;
+}

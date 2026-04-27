@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conversor de Moedas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Conversor de Moedas</h1>
+
+      <input type="number" id="valor" placeholder="Digite o valor" />
+
+      <div class="selects">
+        <select id="moeda-origem">
+          <option value="BRL">🇧🇷 Real</option>
+          <option value="USD">🇺🇸 Dólar</option>
+          <option value="EUR">🇪🇺 Euro</option>
+          <option value="GBP">🇬🇧 Libra</option>
+          <option value="JPY">🇯🇵 Iene</option>
+          <option value="CAD">🇨🇦 Dólar Canadense</option>
+          <option value="AUD">🇦🇺 Dólar Australiano</option>
+          <option value="CHF">🇨🇭 Franco Suíço</option>
+          <option value="CNY">🇨🇳 Yuan</option>
+          <option value="ARS">🇦🇷 Peso Argentino</option>
+        </select>
+
+        <select id="moeda-destino">
+          <option value="USD">🇺🇸 Dólar</option>
+          <option value="BRL">🇧🇷 Real</option>
+          <option value="EUR">🇪🇺 Euro</option>
+          <option value="GBP">🇬🇧 Libra</option>
+          <option value="JPY">🇯🇵 Iene</option>
+          <option value="CAD">🇨🇦 Dólar Canadense</option>
+          <option value="AUD">🇦🇺 Dólar Australiano</option>
+          <option value="CHF">🇨🇭 Franco Suíço</option>
+          <option value="CNY">🇨🇳 Yuan</option>
+          <option value="ARS">🇦🇷 Peso Argentino</option>
+        </select>
+      </div>
+
+      <div class="resultado-box">
+        <span id="resultado">R$ 0,00</span>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
